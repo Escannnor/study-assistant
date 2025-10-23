@@ -1,0 +1,40 @@
+[
+  {
+    "file": "HUMAN REPRODUCTION-1.pdf",
+    "subject": "science",
+    "content_type": "text",
+    "content_length": 318437,
+    "equations_found": 965,
+    "diagrams_detected": false,
+    "mcqs_generated": 5,
+    "mcqs_preview": [
+      {
+        "question": "What is the significance of 'Total Questions' in this scientific context?",
+        "options": [
+          "It's a measurement unit or standard",
+          "It's a fundamental scientific concept or principle",
+          "It's a chemical compound or element",
+          "It's an experimental variable or parameter",
+          "It's a biological organism or species"
+        ],
+        "correct_answer": "It's a fundamental scientific concept or principle",
+        "type": "science_concept"
+      },
+      {
+        "question": "What is the significance of 'Lactiferous' in this scientific context?",
+        "options": [
+          "It's a fundamental scientific concept or principle",
+          "It's an experimental variable or parameter",
+          "It's a measurement unit or standard",
+          "It's a chemical compound or element",
+          "It's a biological organism or species"
+        ],
+        "correct_answer": "It's a fundamental scientific concept or principle",
+        "type": "science_concept"
+      }
+    ],
+    "processing_time_seconds": 12.31,
+    "storage_success": true,
+    "timestamp": "2025-08-29T04:23:07.938124"
+  }
+]

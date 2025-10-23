@@ -1,0 +1,7 @@
+2025-08-29 04:22:41,680 - INFO - Starting Study Assistant Tool
+2025-08-29 04:22:55,624 - INFO - Processing: HUMAN REPRODUCTION-1.pdf
+2025-08-29 04:23:04,054 - INFO - Classified as: science (text)
+2025-08-29 04:23:04,147 - INFO - Found 965 equations
+2025-08-29 04:23:04,218 - INFO - Generated 5 MCQs
+2025-08-29 04:23:07,942 - INFO - Results saved to: output\results_20250829_042307.json
+2025-08-29 04:23:07,952 - INFO - Study Assistant Tool finished

@@ -1,0 +1,26 @@
+[
+  {
+    "file": "3.ELECTROCHEMISTRY.pdf",
+    "subject": "science",
+    "content_type": "text",
+    "content_length": 213528,
+    "equations_found": 5203,
+    "diagrams_detected": false,
+    "mcqs_generated": 3,
+    "processing_time_seconds": 10.67,
+    "storage_success": true,
+    "timestamp": "2025-08-29T03:54:48.773700"
+  },
+  {
+    "file": "HUMAN REPRODUCTION-1.pdf",
+    "subject": "science",
+    "content_type": "text",
+    "content_length": 318437,
+    "equations_found": 1852,
+    "diagrams_detected": false,
+    "mcqs_generated": 3,
+    "processing_time_seconds": 10.95,
+    "storage_success": true,
+    "timestamp": "2025-08-29T03:54:59.722855"
+  }
+]

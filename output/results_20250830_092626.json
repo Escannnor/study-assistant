@@ -1,0 +1,40 @@
+[
+  {
+    "file": "3.ELECTROCHEMISTRY.pdf",
+    "subject": "science",
+    "content_type": "text",
+    "content_length": 213528,
+    "equations_found": 1420,
+    "diagrams_detected": false,
+    "mcqs_generated": 3,
+    "mcqs_preview": [
+      {
+        "question": "What is the significance of 'The' in this scientific context?",
+        "options": [
+          "It's a fundamental scientific concept or principle",
+          "It's a measurement unit or standard",
+          "It's a chemical compound or element",
+          "It's a biological organism or species",
+          "It's an experimental variable or parameter"
+        ],
+        "correct_answer": "It's a fundamental scientific concept or principle",
+        "type": "science_concept"
+      },
+      {
+        "question": "What is the significance of 'Batteris' in this scientific context?",
+        "options": [
+          "It's a biological organism or species",
+          "It's a measurement unit or standard",
+          "It's an experimental variable or parameter",
+          "It's a fundamental scientific concept or principle",
+          "It's a chemical compound or element"
+        ],
+        "correct_answer": "It's a fundamental scientific concept or principle",
+        "type": "science_concept"
+      }
+    ],
+    "processing_time_seconds": 11.61,
+    "storage_success": true,
+    "timestamp": "2025-08-30T09:26:26.542284"
+  }
+]

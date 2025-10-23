@@ -1,0 +1,12 @@
+2025-08-29 03:54:38,096 - INFO - Starting Study Assistant Tool
+2025-08-29 03:54:38,097 - INFO - Found 2 files to process
+2025-08-29 03:54:38,097 - INFO - Processing: 3.ELECTROCHEMISTRY.pdf
+2025-08-29 03:54:45,742 - INFO - Classified as: science (text)
+2025-08-29 03:54:45,910 - INFO - Found 5203 equations
+2025-08-29 03:54:46,005 - INFO - Generated 3 MCQs
+2025-08-29 03:54:48,774 - INFO - Processing: HUMAN REPRODUCTION-1.pdf
+2025-08-29 03:54:57,469 - INFO - Classified as: science (text)
+2025-08-29 03:54:57,580 - INFO - Found 1852 equations
+2025-08-29 03:54:57,666 - INFO - Generated 3 MCQs
+2025-08-29 03:54:59,725 - INFO - Results saved to: output\results_20250829_035459.json
+2025-08-29 03:54:59,726 - INFO - Study Assistant Tool finished
